@@ -1,0 +1,397 @@
+/*
+Theme Name: Wired IT Theme
+Author: Wired IT
+Author URI: https://www.wiredit.mx/
+Description: Template Wired IT 2022
+Version: 1.0
+*/
+
+/* Fonts */
+/*
+@font-face{font-family: 'Nombre_Font';src: url('../fonts/Nombre_Font.eot');src: url('../fonts/Nombre_Font.eot?#iefix') format('embedded-opentype'),url('../fonts/Nombre_Font.woff2') format('woff2'),url('../fonts/Nombre_Font.woff') format('woff'),url('../fonts/Nombre_Font.ttf') format('truetype'),url('../fonts/Nombre_Font.svg#Nombre_Font') format('svg');font-weight: normal;font-style: normal;}
+*/
+
+/* Generic */
+:root {
+  --main-color: #E7A923;
+  --second-color: #BCBBB9;
+}
+.main-color{color: var(--main-color);}
+.second-color{color: var(--second-color);}
+.generic-border{border-radius: 3px 3px 3px 3px;-moz-border-radius: 3px 3px 3px 3px;-webkit-border-radius: 3px 3px 3px 3px;}
+.btn-main{background:var(--main-color);color:white !important;border-radius: 0;padding:10px 15px;font-weight:700;font-size: 17px;line-height: 1;}
+.section{padding-top:50px;padding-bottom:50px;}
+.text-justify{text-align: justify;}
+.h-auto{height: auto;}
+
+.vacantes-native {
+    padding: 12px;
+    border-radius: 4px;
+    appearance: auto;
+    width: 100%;
+    height: 50px;
+    padding-top: 9px;
+    background: #fbfbfb;
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    color: #BCBBB9;
+    border: 1px solid #f2f2f2 !important;
+}
+
+/* Header */
+.navbar-area .nav-container .logo a img{max-width: 200px;}
+
+/* Footer */
+.footer-area .widget_newsfeed ul li{border: none;padding: 5px 0;}
+.footer-area .widget_newsfeed ul li:last-child{border: none;}
+
+/* Menu */
+	#contactModal .btn-base{
+        width: 100%;
+    }
+    #wpcf7-f15-o1 > form > div.row > div:nth-child(6){
+        margin-bottom:0!important
+    }
+    .btn{
+        border-radius: 10px!important;
+    }
+/* Banners */
+
+/* Breadcrumb */
+
+/* Paginator */
+.wp-pagenavi{margin-top: 40px;}
+.wp-pagenavi span,
+.wp-pagenavi a{padding: 5px 14px;border: solid 1px #eee;margin-right: 10px;display: inline-block;background: #eee;transition:.5s all;}
+.wp-pagenavi span:hover,
+.wp-pagenavi a:hover,
+.wp-pagenavi span.current{background: var(--main-color);color: white;}
+
+/* Form */
+/* Visualmente si funciona pero no se va con el formato en el form, esto en JQuery y POST
+.wpcf7-form-control-wrap input[type="text"]{text-transform: capitalize;}
+.wpcf7-form-control-wrap input[type="email"]{text-transform:lowercase;}
+*/
+::-webkit-input-placeholder { /* WebKit browsers */text-transform:none;}
+:-moz-placeholder { /* Mozilla Firefox 4 to 18 */text-transform:none;}
+::-moz-placeholder { /* Mozilla Firefox 19+ */text-transform:none;}
+:-ms-input-placeholder { /* Internet Explorer 10+ */text-transform:none;}
+::placeholder { /* Recent browsers */text-transform:none;}
+.sendmail_form span{color:red;}
+.sendmail_form .sendmail_legend{font-size:.8rem;}
+.sendmail_form .sendmail_ajax_loader{display:none;}
+.sendmail_form .sendmail_result{display:none;margin-bottom:0px}
+
+/* Chat */
+.chat-whatsapp{position:fixed; width:60px; height:60px; bottom:40px; right:40px; color:#FFF; border-radius:50px; text-align:center; z-index:999;}
+.chat-facebook{position:fixed; width:60px; height:60px; bottom:123px; right:40px; color:#FFF; border-radius:50px; text-align:center; z-index:999;}
+.chat-whatsapp img,
+.chat-facebook img{max-width: unset !important;}
+.my-chat{margin-top:22px;}
+
+/* Home */
+.main-search-inner #max_price{padding: 12px;}
+.main-search-inner #max_price::placeholder{color: #9c9da0;}
+.single-product-wrap .thumb .cat{font-size: 12px;left: 0;right: 0;text-align: center;margin-left: 0;}
+.single-category-product-wrap .thumb img{height: 250px;object-fit: cover;}
+
+/* About us */
+#about-box .box-mision{background-color: #f4f4f4;border-radius: 10px;padding: 20px;text-align: justify;margin: 20px 0;min-height: 275px;}
+#about-box .box-mision h3{font-size: 25px;}
+#about-box .box-mision.valores{text-align: center;}
+#about-box .box-mision.valores ul{display: flex;justify-content: center;flex-wrap: wrap;padding: 0;}
+#about-box .box-mision.valores ul li{flex: 0 0 33%;padding: 15px;list-style: none;}
+#about-box .box-mision.valores ul li b{display: block;}
+
+/* Services */
+.service-area iframe{height: 100%;min-height: 200px;}
+
+/* Contact */
+.single-input-inner textarea{height: 150px;}
+
+/* Captcha */
+.grecaptcha-badge { visibility: hidden!important; }
+
+/* Inmobiliario */
+.single-product-wrap .thumb img{height: 250px;object-fit: cover;width: 100%;}
+.slick-slide img{
+    width: 70%;
+    margin: 0 auto;
+    margin-top: 12px;
+}
+
+/* Carousel infinity */
+.carousel-infinity{transition-timing-function: linear;}
+
+/* FAQS */
+#accordionFAQS .card{    margin-bottom: 20px;
+    border: none;
+    color: white;}
+#accordionFAQS .card > div.card-header{       padding: .35rem; background-color: rgba(0, 24, 77, 0.8);
+    border-bottom: solid 1px rgba(0, 24, 77, 0.8);}
+#accordionFAQS .card > div.card-header a:hover{color: white;}
+#accordionFAQS .card > div:last-child .card-body{padding: 10px 20px;}
+#accordionFAQS .card > div:last-child .card-body p{margin-bottom: 5px;}
+
+
+.social-share-list{
+    list-style: none;
+}
+
+.social-share-list li a:before {
+display: none;
+}
+/* ======== Comentarios WordPress con Bootstrap ======== */
+#commentform {
+    background: #fff;
+    border-radius: 0.5rem;
+    padding: 2rem;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  }
+  
+  #commentform p {
+    margin-bottom: 1.5rem;
+  }
+  
+  #commentform label {
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    display: block;
+    color: #333;
+  }
+  
+  #commentform textarea,
+  #commentform input[type="text"],
+  #commentform input[type="email"],
+  #commentform input[type="url"] {
+    width: 100%;
+    border: 1px solid #ced4da;
+    border-radius: 0.375rem;
+    padding: 0.75rem;
+    font-size: 1rem;
+    color: #495057;
+    background-color: #fff;
+    transition: border-color 0.15s ease-in-out;
+  }
+  
+  #commentform textarea:focus,
+  #commentform input[type="text"]:focus,
+  #commentform input[type="email"]:focus,
+  #commentform input[type="url"]:focus {
+    outline: none;
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+  }
+  
+  #commentform .form-submit {
+    margin-top: 1.5rem;
+  }
+  
+  #commentform input[type="submit"] {
+    background-color: #0d6efd;
+    color: #fff;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 0.375rem;
+    transition: background-color 0.3s ease;
+  }
+  
+  #commentform input[type="submit"]:hover {
+    background-color: #0b5ed7;
+  }
+  
+  #commentform .logged-in-as {
+    font-size: 0.9rem;
+    color: #6c757d;
+  }
+  
+  #commentform .required-field-message {
+    display: block;
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+    color: #dc3545;
+  }
+  /* ======== Estilo para comentarios ======== */
+
+.commentlist {
+    list-style: none;
+    padding-left: 0;
+  }
+  
+  .commentlist > li.comment {
+    border: 1px solid #e0e0e0;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    background-color: #fff;
+    box-shadow: 0 0 5px rgba(0,0,0,0.03);
+  }
+  
+  .comment .comment-body {
+    margin: 0;
+  }
+  
+  .comment .comment-author {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #0d6efd;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+  }
+  
+  .comment .comment-author .fn {
+    font-weight: 600;
+    margin-right: 0.25rem;
+  }
+  
+  .comment .comment-author .says {
+    font-weight: normal;
+    font-size: 0.95rem;
+    color: #6c757d;
+  }
+  
+  .comment .comment-meta {
+    font-size: 0.875rem;
+    margin-bottom: 1rem;
+    color: #6c757d;
+  }
+  
+  .comment .comment-meta a {
+    color: #6c757d;
+    text-decoration: none;
+  }
+  
+  .comment .comment-meta a:hover {
+    text-decoration: underline;
+  }
+  
+  .comment .comment-edit-link {
+    margin-left: 10px;
+    font-size: 0.8rem;
+    color: #dc3545;
+  }
+  
+  .comment p {
+    font-size: 1rem;
+    color: #333;
+    margin: 0;
+  }
+  
+  #comments {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-top: 3rem;
+    margin-bottom: 2rem;
+    color: #333;
+  }
+  
+  .comment-reply-title {
+    font-size: 1.25rem;
+    font-weight: 500;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .navigation {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .navigation .alignleft,
+  .navigation .alignright {
+    font-size: 0.95rem;
+  }
+  
+  .navigation a {
+    color: #0d6efd;
+    text-decoration: none;
+  }
+  
+  .navigation a:hover {
+    text-decoration: underline;
+  }
+  
+/* ======== Compartir en redes sociales ======== */
+
+  .social-share-box .share-title {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #333;
+  }
+  
+  .btn-social {
+    padding: 0.5rem 1.2rem;
+    font-weight: 500;
+    color: #fff;
+    border-radius: 50px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .btn-facebook {
+    background-color: #3b5998;
+  }
+  .btn-facebook:hover {
+    background-color: #2d4373;
+  }
+  
+  .btn-twitter {
+    background-color: #1da1f2;
+  }
+  .btn-twitter:hover {
+    background-color: #0d95e8;
+  }
+  
+  .btn-linkedin {
+    background-color: #0077b5;
+  }
+  .btn-linkedin:hover {
+    background-color: #005582;
+  }
+  
+
+  .btn-social.btn.btn-sm {
+        height: 28px;
+        line-height: 20px;
+        font-size: 11px;
+        width: 66px;
+        margin-right: 5px;
+        padding: 5px;
+    }
+    
+
+.single-thumbnail-slider {
+  width: 100%;
+  text-align: center;
+}
+
+.single-thumbnail-slider .slider-item img {
+  width: auto;
+  height: auto;
+  max-height: 80vh;
+  max-width: 100%;
+  object-fit: contain;
+  margin: 0 auto;
+  display: block;
+}
+
+
+/*REFERENCIA PARA LAS MEDIDAS https://css-tricks.com/snippets/css/media-queries-for-standard-devices/ */
+/*MEDIA QUERY GENERICO QUE PUEDE APLICAR PARA TODOS LOS CELULARES*/
+@media screen and (max-width: 1399px){
+	
+}
+@media screen and (max-width: 1199px){
+	
+}
+@media screen and (max-width: 991px){
+	.navbar-collapse{position: absolute;top: 50px;z-index: 3;padding: 10px;position: absolute;top: 50px;z-index: 3;background: white;padding: 10px;}
+}
+@media screen and (max-width: 767px){
+	
+}
+@media screen and (max-width: 575px){
+	
+}
